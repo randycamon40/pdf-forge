@@ -3,7 +3,7 @@
   "short_name": "PDFForge",
   "description": "Editor formulir PDF lokal: deteksi kotak, isi per sel, tanda tangan, export PDF PNG Word.",
   "lang": "id",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
