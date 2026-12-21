@@ -1,4 +1,4 @@
-const CACHE = 'pdfforge-cache-v1';
+const CACHE = 'pdfforge-cache-v1.0.1';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
