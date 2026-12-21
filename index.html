@@ -284,7 +284,7 @@ async function detect(pg,tc){
 /* ===== 3. Render overlay (satu sistem koordinat dengan viewport PDF.js) ===== */
 const cov=f=>f.dots?!!S.V[f.id]:(!!f.v0||!!S.V[f.id]);
 const bx=(x,y,w,h)=>`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
-const fmtCss=s=>`font-weight:${s&&s.b?700:400};font-style:${s&&s.i?'italic':'normal'};text-decoration:${s&&s.u?'underline':'none'};text-underline-offset:1px`;
+const fmtCss=s=>`font-weight:${s&&s.b?900:400};-webkit-text-stroke:${s&&s.b?'.4px currentColor':'0 transparent'};font-style:${s&&s.i?'italic':'normal'};text-decoration:${s&&s.u?'underline':'none'};text-underline-offset:1px`;
 const fmtHtml=(s,st)=>{let h=esc(s);if(st&&st.u)h='<u>'+h+'</u>';if(st&&st.i)h='<i>'+h+'</i>';if(st&&st.b)h='<b>'+h+'</b>';return h};
 function dateTxt(v){return v}
 function draw(){
